@@ -17,7 +17,7 @@ This function will launch player into sky, open their elytra then boost flying, 
 
 ### Example
 
-Set `/nu launch 90 0 4 20 5 @p` in command block, when player activate the command block with elytra on, player will be launched horizontally to north for 20 ticks at speed 4, then open player's elytra and boost player with speed 5. This function is typically used for an 'Airport', or 'Elytra Launcher'.
+Set `/nu launch 90 0 4 20 5 @p` in command block, when player activate the command block with elytra on, player will be launched horizontally to north for 20 ticks at speed 4, then open player's elytra and boost player with speed 5 to the direction player is watching at. This function is typically used for an 'Airport', or 'Elytra Launcher'.
 
 # Permission
 

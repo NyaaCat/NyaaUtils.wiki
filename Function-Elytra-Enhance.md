@@ -43,7 +43,7 @@ disabled_world:
 * `elytra_fuel` - To save fuel item data. Default is gun powder. **DO NOT TOUCH** - Use in-game command to change.
 * `elytra_min_velocity` - Elytra velocity value lower than this value can be boosted.
 * `elytra_max_velocity` - Elytra velocity boost value.
-* `elytra_power_duration` - On every fuel consume, set player velocity to `elytra_max_velocity` for `elytra_power_duration` seconds.
+* `elytra_power_duration` - On every fuel consume, set player velocity to `elytra_max_velocity` for `elytra_power_duration` seconds, so that player can climb up or fly in any direction or even make fly shows.
 * `elytra_boost_max_height` - Player Y position higher than this value will not be boosted.
 * `elytra_durability_notify` - When elytra durability less than this value, notifies player.
 * `elytra_fuel_notify` - When fuel item in player's pack less than this value, notifies player.

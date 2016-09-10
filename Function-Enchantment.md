@@ -14,13 +14,13 @@ Enchant item with `Enchantment` at `Level`.
 /nu enchantinfo
 ```
 
+Check enchant possibility rates and available enchantments, as well as cool down status.
+
 ```
 /nu addenchantsrc
 ```
 
 Add enchanted book currently holding to valid enchant source list.
-
-Check available enchantments and rates, as well as cool down status.
 
 # Permission
 

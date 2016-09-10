@@ -19,6 +19,10 @@ nu launch <Yaw> <Pitch> <Speed> <Delay> <LaunchSpeed> [Player]
 
 * `nu.launch` defaults to op
 
+# Config
+
+Not applicable. 
+
 # Usage
 
 1. Set correct command in command block (op in creative mode)
@@ -26,7 +30,3 @@ nu launch <Yaw> <Pitch> <Speed> <Delay> <LaunchSpeed> [Player]
 3. Adjust and keep direction you are watching
 4. Activate the command block
 5. Enjoy flying
-
-# Config
-
-Not applicable. 

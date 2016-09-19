@@ -79,4 +79,4 @@ Explanation:
 1. Hold the item to be repaired in main hand
 2. Command `/nu repair info` to get repair information
 3. Hold required material in off hand
-4. Command `/nu repair hand` execute 1 repair and consumes 1 material, or `/nu repair full` to execute a full repair, costs all material and exp needed. If material/exp is insufficient, on any of the requirement fails the repair will stop so you will get max possible durability regain.
+4. Command `/nu repair hand` execute 1 repair and consumes 1 material, or `/nu repair full` to execute a full repair, costs all material and exp needed. If material/exp is insufficient, on any of the requirements fails the repair will stop so you will get max possible durability regain.

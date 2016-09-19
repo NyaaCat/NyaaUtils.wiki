@@ -73,3 +73,10 @@ Explanation:
 
 * To fully repair an diamond sword with no enchantment require 2 diamonds, every diamond consumption cost 2 points of exp. Enchantment cost modifier is `0.5` and no repair time limitation applied so no NBT will be written to item.
 * If the diamond sword (vanilla durability 1561) is enchanted with `sharpness III` and `durability I`, then enchantment summary is `1 + 3 = 4` so each diamond consumption gets `floor(1561 / (2 + 2 * 0.5)) = 520` durability regain, and costs `floor(2 + 0.5 * 4) = 4` points of exp.
+
+### As user
+
+1. Hold the item to be repaired in main hand
+2. Command `/nu repair info` to get repair information
+3. Hold required material in off hand
+4. Command `/nu repair hand` execute 1 repair and consumes 1 material, or `/nu repair full` to execute a full repair, costs all material and exp needed. If material/exp is insufficient, on any of the requirement fails the repair will stop so you will get max possible durability regain.

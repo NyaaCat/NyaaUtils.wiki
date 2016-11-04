@@ -30,8 +30,9 @@ Add enchanted book currently holding to valid enchant source list.
 
 # Config
 
+File `config.yml`
+
 ```
-enchantSrc: {}
 enchantCooldown: 1200
 chanceSuccess: 1
 chanceModerate: 1
@@ -67,7 +68,6 @@ enchantMaxLevel:
   LURE: 3
 ```
 
-* `enchantSrc` is automatically saved when op add enchant source. **DO NOT TOUCH**.
 * `enchantCooldown` cool down time in ticks, enchant success will not appear when player is cooling down.
 * Enchant rates:
   * `chanceSuccess` - remove corresponding enchantment from book and add to item with specified level
@@ -76,6 +76,8 @@ enchantMaxLevel:
   * `chanceDestroy` - remove corresponding enchantment from book and destroy the item
   * All rates are integer. E.g., set all rates to 1, and each enchant result possibility is 25%.
 * `enchantMaxLevel` set each enchant max allowed level, player can not superimpose enchantment level higher than this limit.
+
+File `enchantsrc.yml` is automatically saved when op add enchant source. **DO NOT TOUCH**.
 
 # Usage
 

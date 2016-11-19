@@ -18,3 +18,5 @@ damageStatEnabled: true
 # Usage
 
 # API
+
+[Source code](https://github.com/NyaaCat/nyaautils/blob/master/src/main/java/cat/nyaa/nyaautils/DamageStatListener.java)

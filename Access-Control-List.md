@@ -22,6 +22,7 @@ default:
   enchant: true
   repair: false
 ```
+`repair: false` indicates that items containing `some lore` cannot be repaired
 
 # Usage
 

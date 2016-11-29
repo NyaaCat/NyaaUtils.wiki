@@ -26,3 +26,6 @@ default:
 # Usage
 
 Add lore to `acl.yml` and define whether item with this lore can be enchanted or repaired. the `default` matches all other lore, a.k.a when no match for defined lore in ACL, `default` controls the action.
+
+# Note
+It's renamed to `GlobalLoreBlacklist` in the code but still use `acl.yml` as config file name for compatibility.

@@ -51,5 +51,5 @@ Remember to write document for the `help` subcommand.
 # Customize subcommand dispatch
 By default, `CommandReceiver` picks the first argument and search for matching subcommand handler.  
 It will print the help message then return if no suitable handler is found.  
-If you want to customize this behavior, you can overwrite the `onCommand` method.  
+If you want to customize this behavior, you can overwrite the `acceptCommand` method.  
 [Example](https://github.com/NyaaCat/nyaautils/blob/master/src/main/java/cat/nyaa/nyaautils/enchant/EnchantCommands.java)

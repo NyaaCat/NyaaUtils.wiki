@@ -40,3 +40,16 @@ A command handler annotated with `@SubCommand(value="subcmd")` should return `su
 The main command handler should return an empty string.
 
 Specially, the `help` subcommand is provided for every `CommandReceiver` since the method is defined in `CommandReceiver` it self.
+
+# Language File
+Each subcommand is automatically related to a set of descriptions in the language file.
+- `manual.<subCommand>.<subsubCommand>.description`
+- `manual.<subCommand>.<subsubCommand>.usage`
+
+For real example, please refer to the [language file](https://github.com/NyaaCat/nyaautils/blob/master/src/main/resources/lang/en_US.yml)  
+Remember to write document for the `help` subcommand.
+# Customize subcommand dispatch
+By default, `CommandReceiver` with pick the first argument and search for matching subcommand handler.  
+It will print the help message then return if no suitable handler is found.  
+If you want to customize this behavior, you can overwrite the `onCommand` method.  
+[Example](https://github.com/NyaaCat/nyaautils/blob/master/src/main/java/cat/nyaa/nyaautils/enchant/EnchantCommands.java)

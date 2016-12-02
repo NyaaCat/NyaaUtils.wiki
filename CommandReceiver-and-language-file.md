@@ -30,3 +30,13 @@ If it's a field, this field type should have a constructor in this form
 ``` java
 public <init>(Object plugin, Internationalization i18n);
 ```
+If it's a method, it should be in this form
+``` java
+public void commandName(CommandSender sender, Arguments args);
+```
+
+The abstract method `getHelpPrefix` is used to determine the correct command prefix of a subcommand.
+A command handler annotated with `@SubCommand(value="subcmd")` should return `subcmd` as it's helpPrefix.
+The main command handler should return an empty string.
+
+Specially, the `help` subcommand is provided for every `CommandReceiver` since the method is defined in `CommandReceiver` it self.

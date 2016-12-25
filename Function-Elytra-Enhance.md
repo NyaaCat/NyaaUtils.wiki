@@ -11,17 +11,29 @@ Unlimited Elytra Gliding.
 Toggle Elytra Power mode ON/OFF.
 
 ```
-/nu addfuel
+/nu el addfuel [durability]
 ```
 
-Add item holding in hand as elytra fuel.
+Add item holding in hand as elytra fuel. There are 2 types of fuel:
+
+1. Simple one-time consumption fuel, just custom an item and use `/nu el addfuel` to save, this type of fuel can have only one in the configuration file, save another item will overwrite existing one.
+2. If `[durability]` presents, this item will be saved as durable fuel. This type of fuel can have multiple items and each of them have a unique id.
+
+```
+/nu el givefuel [player] [id] [amount]
+```
+
+Give `[player]` the fuel of `[id]` by `[amount]`. Every fuel item will be signed with random string in lore so this fuel item can not be stacked for reasons.
 
 # Permission
 
 * `nu.elytratoggle` To use `/nu el` command, defaults to all.
 * `nu.addfuel` To add item as fuel, defaults to op.
+* `nu.givefuel` To give fuel in specific id and amount to a player. Defaults to op.
 
 # Config
+
+File `fuel.yml`
 
 ```
 elytra_enhance_enabled: true

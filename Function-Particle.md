@@ -149,6 +149,16 @@ particles:
       extra: 1.0
 ```
 
+Limits explained:
+
+* `offsetX` - the offset in X axis 
+* `offsetY` - the offset in Y axis
+* `offsetZ` - the offset in Z axis
+* `set` - Amount of particles per set, e.g., set value to 3 will allow add 3 particle configurations in one set.
+* `amount` - Maximum particles spawn at a time per configuration
+* `freq` - Particle spawn frequency
+* `extra` - Extra options, speed or color etc.
+
 # Usage
 
 See commands.

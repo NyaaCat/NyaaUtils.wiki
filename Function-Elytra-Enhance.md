@@ -23,7 +23,7 @@ Add item holding in hand as elytra fuel. There are 2 types of fuel:
 /nu el givefuel [player] [id] [amount]
 ```
 
-Give `[player]` the fuel of `[id]` by `[amount]`. Every fuel item will be signed with random string in lore so this fuel item can not be stacked for reasons.
+Give `[player]` the fuel of `[id]` by `[amount]`. Every fuel item will be signed with random string in lore so this fuel item can not be stacked.
 
 # Permission
 

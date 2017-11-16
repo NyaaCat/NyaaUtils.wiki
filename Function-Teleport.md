@@ -71,3 +71,5 @@ Remove:
 * Please keep permissions like `essentials.home.bed`, `essentials.home.multiple.vip`... if you already have these.
 
 Edit `NyaaUtils/config.yml` as need and reload the plugin.
+
+Install [Ourtown](https://github.com/NyaaCat/Ourtown) to calculate fees per player-selected spawn points.

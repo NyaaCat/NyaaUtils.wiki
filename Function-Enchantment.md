@@ -68,7 +68,7 @@ enchantMaxLevel:
   LURE: 3
 ```
 
-* `enchantCooldown` cool down time in ticks, enchant success will not appear when player is cooling down.
+* `enchantCooldown` cool down time in ticks, enchant result will not be `chanceSuccess` when player is cooling down.
 * Enchant rates:
   * `chanceSuccess` - remove corresponding enchantment from book and add to item with specified level
   * `chanceModerate` - remove corresponding enchantment from book and add to item with half of specified level

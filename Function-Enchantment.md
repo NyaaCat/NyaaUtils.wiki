@@ -83,7 +83,7 @@ File `enchantsrc.yml` is automatically saved when op add enchant source. **DO NO
 
 ### As op
 
-1. Customize an enchanted book in name or lore, or both. Not the plugin will only check if item id, damage value, name and lore all exactly match, but not enchants stored. This makes one enchanted book with multiple enchants can be used for multiple times.
+1. Customize an enchanted book in name or lore, or both. Note the plugin will only check if item id, damage value, name and lore all exactly match, but not enchants stored. This makes one enchanted book with multiple enchants can be used for multiple times.
 2. Hold the book and type `/nu addenchantsrc`
 
 ### As player

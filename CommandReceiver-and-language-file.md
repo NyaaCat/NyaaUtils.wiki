@@ -1,0 +1,1 @@
+This document has been moved to [NyaaCore Wiki](https://github.com/NyaaCat/NyaaCore/wiki/CommandReceiver)

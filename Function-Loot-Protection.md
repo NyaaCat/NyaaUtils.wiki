@@ -1,7 +1,7 @@
 # Loot Protection
 
 Protect loot belonging based on Attack Stats. Loot item will be directly sent to corresponding player's pack.
-
+Experience dropped by mobs will also be collected, see [Exp Auto Collect](https://github.com/NyaaCat/NyaaUtils/wiki/Function-Exp-Auto-Collect).
 # Command
 
 ```

@@ -23,6 +23,8 @@ Note that experience capsules are not "protected".
 If you throw the experience bottle capsule or feed the fish capsule to your cat,
 the experience stored will vanish.
 
+Exp capsules can be stacked, but you cannot `store`/`restore` stacked capsules.
+
 ## Permissions
 
     nu.expcap.store

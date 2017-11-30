@@ -19,6 +19,15 @@ Retrieve stored exp (while holding a valid capsule):
 
     /nu expcap restore <amount>
 
+You can also use `ALL` to store/restore all experience:
+
+    /nu expcap store ALL
+    /nu expcap restore ALL
+
+OPs can force set stored exp amount, bypassing type & stack check:
+
+    /nu expcap set <amount>
+
 Note that experience capsules are not "protected".
 If you throw the experience bottle capsule or feed the fish capsule to your cat,
 the experience stored will vanish.
@@ -29,6 +38,7 @@ Exp capsules can be stacked, but you cannot `store`/`restore` stacked capsules.
 
     nu.expcap.store
     nu.expcap.restore
+    nu.expcap.set
 
 ## Mechanism
 Experience data is stored completely in lore.

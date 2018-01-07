@@ -11,13 +11,13 @@ Distribute customized enchanted books to player and let them enchant ANY item wi
 Enchant item with `Enchantment` at `Level`.
 
 ```
-/nu enchantinfo
+/nu enchant info
 ```
 
 Check enchant possibility rates and available enchantments, as well as cool down status.
 
 ```
-/nu addenchantsrc
+/nu enchant addsrc
 ```
 
 Add enchanted book currently holding to valid enchant source list.

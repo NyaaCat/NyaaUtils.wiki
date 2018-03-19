@@ -42,6 +42,8 @@ mention:
   blink: true
 ```
 
+Here is a list of complete sounds in minecraft: https://www.digminecraft.com/lists/sound_list_pc.php
+
 Possible values for `notification`:
 
 - `TITLE`

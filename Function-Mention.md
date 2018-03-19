@@ -42,6 +42,13 @@ mention:
   blink: true
 ```
 
+Possible values for `notification`:
+
+- `TITLE`
+- `SUBTITLE`
+- `ACTION_BAR`
+- `NONE` <- this will disable on-screen title mentions.
+
 # Usage
 
 Mention other players by using:

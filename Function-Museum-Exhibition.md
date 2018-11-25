@@ -13,3 +13,19 @@ Permissions will be set to suitable automatically.
 # Config
 
 # Usage
+
+Look at an Item Frame with item in it, and type
+
+```
+/nu exhibition set
+```
+
+Will return the item to you and then lock the item frame. It can't be destroyed nor item can be taken out.
+
+If a written book is locked in the item frame, right click it will allow you to read it without take out.
+
+To unlock, look at the item frame and type
+
+```
+/nu exhibition unset
+```

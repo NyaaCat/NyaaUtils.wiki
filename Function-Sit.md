@@ -24,6 +24,7 @@ sit:
       y: -0.25
       z: 0.0
     stair:
+      __class__: cat.nyaa.nyaautils.sit.SitLocation
       blocks:
       - OAK_STAIRS
       - BIRCH_STAIRS

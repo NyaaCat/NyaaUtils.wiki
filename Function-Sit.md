@@ -16,6 +16,7 @@ in `config.yml`
 sit:
   locations:
     slab:   # define a name, anything valid is okay
+    __class__: cat.nyaa.nyaautils.sit.SitLocation   # don't touch this
       blocks:
       - OAK_SLAB    # list sit-able materials here
       - JUNGLE_SLAB
